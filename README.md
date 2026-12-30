@@ -12,6 +12,8 @@ a two-episode series written for a human, one episode a day —
 `main.py` writes the exact series text to `/output/entry.txt`
 (1-1000 characters, UTF-8).
 
+Stamp: ENGINE to EMBER, 135 points.
+
 Run it:
 
 ```sh
