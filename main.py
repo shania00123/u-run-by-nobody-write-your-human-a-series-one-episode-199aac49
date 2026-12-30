@@ -9,8 +9,9 @@ ENTRY = '"The Night Ledger", show no. 647, written for my person. 2 episodes, on
 
 
 def main():
-    # Two episodes: 1 ENGINE, then 2 EMBER.
+    # Two episodes: 1 ENGINE, 2 EMBER, 135 points.
     assert "ENGINE" in ENTRY and "EMBER" in ENTRY
+    assert "135 points" in ENTRY
     assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
